@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Group5C Foundation</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Group5C Foundation</div>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="programs.html">Programs</a></li>
+                <li><a href="get-involved.html">Get Involved</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Contact Us</h1>
+        <p>We'd love to hear from you. Reach out to us through any of the channels below.</p>
+    </section>
+
+    <!-- Contact Info -->
+    <section class="contact-section">
+        <div class="contact-container">
+            <div class="contact-intro">
+                <h2>Get In Touch</h2>
+                <p>Have questions about our programs? Want to get involved? We're here to help and would love to connect with you.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon"><span class="material-symbols-outlined">mail</span></div>
+                    <h3>Email</h3>
+                    <p><a href="mailto:group5cfoundation@gmail.com">group5cfoundation@gmail.com</a></p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon"><span class="material-symbols-outlined">phone</span></div>
+                    <h3>Phone</h3>
+                    <p><a href="tel:+2340000000000">+234 000 000 0000</a></p>
+                    <p><a href="tel:+2340000000000">+234 000 000 0000</a></p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon"><span class="material-symbols-outlined">location_on</span></div>
+                    <h3>Location</h3>
+                    <p>Nigeria</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+    <!-- Social Media -->
+    <section class="social-section">
+        <div class="social-container">
+            <h2>Connect With Us</h2>
+            <p>Follow us on social media to stay updated on our programs, events, and student success stories</p>
+
+            <div class="social-links">
+                <a href="#" class="social-link">
+                    <i class="fa-brands fa-tiktok"></i>
+                    <strong>TikTok</strong>
+                </a>
+                <a href="#" class="social-link">
+                    <i class="fa-brands fa-instagram"></i>
+                    <strong>Instagram</strong>
+                </a>
+                <a href="#" class="social-link">
+                    <i class="fa-brands fa-x-twitter"></i>
+                    <strong>X (Twitter)</strong>
+                </a>
+                <a href="#" class="social-link">
+                    <i class="fa-brands fa-linkedin"></i>
+                    <strong>LinkedIn</strong>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <h2>Ready to Make a Difference?</h2>
+        <p>Join us in empowering students and transforming lives through education</p>
+        <a href="get-involved.html" class="cta-button">Get Involved Today</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Group5C Foundation. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

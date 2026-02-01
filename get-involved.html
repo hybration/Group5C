@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Involved - Group5C Foundation</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Group5C Foundation</div>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="programs.html">Programs</a></li>
+                <li><a href="get-involved.html">Get Involved</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Get Involved Hero Section -->
+    <section class="hero">
+        <h1>Get Involved</h1>
+        <p>Join us in making a difference in students' lives. Every contribution matters.</p>
+    </section>
+
+    <!-- Ways to Help -->
+    <section class="ways-section">
+        <div class="ways-container">
+            <h2>Ways to Make an Impact</h2>
+            <p class="ways-intro">Whether you have time, resources, or expertise to share, there's a perfect way for you to support our mission and empower students.</p>
+            
+            <div class="ways-grid">
+                <div class="way-card">
+                    <div class="way-icon"><span class="material-symbols-outlined">volunteer_activism</span></div>
+                    <h3>Volunteer</h3>
+                    <p>Share your time and skills as a tutor, mentor, or program assistant. Make a direct impact on students' lives.</p>
+                    <a href="#volunteer" class="way-button">Volunteer Now</a>
+                </div>
+
+                <div class="way-card">
+                    <div class="way-icon"><span class="material-symbols-outlined">payments</span></div>
+                    <h3>Donate</h3>
+                    <p>Your financial support helps us provide scholarships, resources, and opportunities to more students.</p>
+                    <a href="#donate" class="way-button">Make a Donation</a>
+                </div>
+
+                <div class="way-card">
+                    <div class="way-icon"><span class="material-symbols-outlined">business</span></div>
+                    <h3>Partner</h3>
+                    <p>Collaborate with us as a corporate sponsor, school partner, or community organization.</p>
+                    <a href="#partner" class="way-button">Become a Partner</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Volunteer Form -->
+    <section class="form-section" id="volunteer">
+        <div class="form-container">
+            <h2>Volunteer with Us</h2>
+            <form>
+                <div class="form-group">
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Gender:</label>
+                    <div class="gender-options">
+                        <label>
+                            <input type="radio" name="gender" value="male" required>
+                            Male
+                        </label>
+                        <label>
+                            <input type="radio" name="gender" value="female" required>
+                            Female
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+234" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="age">Age:</label>
+                    <input type="number" id="age" name="age" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="location">Location:</label>
+                    <select id="location" name="location" required>
+                        <option value="">-- Select your state --</option>
+                        <option value="Abia">Abia</option>
+                        <option value="Adamawa">Adamawa</option>
+                        <option value="Akwa Ibom">Akwa Ibom</option>
+                        <option value="Anambra">Anambra</option>
+                        <option value="Bauchi">Bauchi</option>
+                        <option value="Bayelsa">Bayelsa</option>
+                        <option value="Benue">Benue</option>
+                        <option value="Borno">Borno</option>
+                        <option value="Cross River">Cross River</option>
+                        <option value="Delta">Delta</option>
+                        <option value="Ebonyi">Ebonyi</option>
+                        <option value="Edo">Edo</option>
+                        <option value="Ekiti">Ekiti</option>
+                        <option value="Enugu">Enugu</option>
+                        <option value="FCT">Federal Capital Territory</option>
+                        <option value="Gombe">Gombe</option>
+                        <option value="Imo">Imo</option>
+                        <option value="Jigawa">Jigawa</option>
+                        <option value="Kaduna">Kaduna</option>
+                        <option value="Kano">Kano</option>
+                        <option value="Katsina">Katsina</option>
+                        <option value="Kebbi">Kebbi</option>
+                        <option value="Kogi">Kogi</option>
+                        <option value="Kwara">Kwara</option>
+                        <option value="Lagos">Lagos</option>
+                        <option value="Nasarawa">Nasarawa</option>
+                        <option value="Niger">Niger</option>
+                        <option value="Ogun">Ogun</option>
+                        <option value="Ondo">Ondo</option>
+                        <option value="Osun">Osun</option>
+                        <option value="Oyo">Oyo</option>
+                        <option value="Plateau">Plateau</option>
+                        <option value="Rivers">Rivers</option>
+                        <option value="Sokoto">Sokoto</option>
+                        <option value="Taraba">Taraba</option>
+                        <option value="Yobe">Yobe</option>
+                        <option value="Zamfara">Zamfara</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="why">Why do you want to volunteer with us?</label>
+                    <textarea id="why" name="why" required></textarea>
+                </div>
+
+                <button type="submit" class="submit">Submit Application</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Donation Section -->
+    <section class="form-section" id="donate">
+        <div class="form-container">
+            <h2>Support Our Mission</h2>
+            <form id="donationForm">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email-address" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="amount">Amount</label>
+                    <input type="number" id="amount" name="amount" placeholder="Enter amount" required>
+                </div>
+
+                <button type="submit" class="submit" onclick="payWithPaystack()">Donate Now</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Partnership Section -->
+    <section class="partnership-section" id="partner">
+        <div class="partnership-content">
+            <h2>Partner With Us</h2>
+            <p>We collaborate with organizations that share our commitment to educational equity. Together, we can amplify our impact and reach more students in need.</p>
+
+            <div class="partnership-types">
+                <div class="partnership-type">
+                    <h4>Corporate Sponsors</h4>
+                </div>
+                <div class="partnership-type">
+                    <h4>Educational Institutions</h4>
+                </div>
+                <div class="partnership-type">
+                    <h4>Community Organizations</h4>
+                </div>
+                <div class="partnership-type">
+                    <h4>Foundations & Grants</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Group5C Foundation. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+    </script>
+
+    <script src="https://js.paystack.co/v2/inline.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

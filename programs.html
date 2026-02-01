@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Programs - Group5C Foundation</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Group5C Foundation</div>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="programs.html">Programs</a></li>
+                <li><a href="get-involved.html">Get Involved</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Programs Hero Section -->
+    <section class="hero">
+        <h1>Our Programs</h1>
+        <p>Comprehensive support designed to help students succeed at every stage of their educational journey</p>
+    </section>
+
+    <!-- Programs Intro -->
+    <section class="programs-intro">
+        <div class="programs-intro-content">
+            <h2>Empowering Students Through Action</h2>
+            <p>Our programs are built on years of experience and research into what truly helps students succeed. We take a holistic approach, addressing not just academic needs but also providing mentorship, resources, and opportunities that set students up for long-term success.</p>
+        </div>
+    </section>
+
+    <!-- Academic Tutoring Program -->
+    <section class="program-section">
+        <div class="program-content">
+            <div class="program-info">
+                <h2>Academic Tutoring</h2>
+                <p>Our flagship tutoring program provides personalized academic support to help students master challenging subjects and build lasting confidence in their abilities. We match students with qualified tutors who understand their unique learning styles and challenges.</p>
+                
+                <ul class="program-features">
+                    <li>One-on-one tutoring sessions tailored to individual needs</li>
+                    <li>Group study sessions for collaborative learning</li>
+                    <li>Support in math, science, language arts, and more</li>
+                    <li>Test preparation and study skills development</li>
+                    <li>Flexible scheduling including after-school and weekend sessions</li>
+                </ul>
+            </div>
+           <div class="program-visual">
+            <span class="material-symbols-outlined">menu_book</span>
+           </div>
+        </div>
+    </section>
+
+    <!-- Mentorship Program -->
+    <section class="program-section">
+        <div class="program-content">
+           <div class="program-visual">
+            <span class="material-symbols-outlined">handshake</span>
+           </div>
+            <div class="program-info">
+                <h2>Mentorship Program</h2>
+                <p>Our mentorship program connects students with experienced professionals and educators who provide guidance, support, and real-world insights. Mentors help students navigate academic challenges, explore career paths, and develop essential life skills.</p>
+                
+                <ul class="program-features">
+                    <li>Carefully matched mentor-mentee pairings</li>
+                    <li>Regular one-on-one mentoring sessions</li>
+                    <li>Career exploration and college planning guidance</li>
+                    <li>Networking opportunities and industry exposure</li>
+                    <li>Personal development and leadership training</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scholarship Fund -->
+    <section class="program-section">
+        <div class="program-content">
+            <div class="program-info">
+                <h2>Scholarship Fund</h2>
+                <p>Financial barriers should never stand in the way of education. Our scholarship fund provides financial assistance to deserving students, helping them access educational opportunities, purchase necessary materials, and focus on their studies without financial stress.</p>
+                
+                <ul class="program-features">
+                    <li>Merit and need-based scholarships available</li>
+                    <li>Support for tuition, books, and educational supplies</li>
+                    <li>Tertiary Institutions application and entrance exam fee assistance</li>
+                    <li>Technology grants for students needing computers or internet access</li>
+                    <li>Special opportunity funds for educational programs and camps</li>
+                </ul>
+            </div>
+            <div class="program-visual">
+                <span class="material-symbols-outlined">school</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tertiary Institution Prep Program -->
+    <section class="program-section">
+        <div class="program-content">
+            <div class="program-visual">
+                <span class="material-symbols-outlined">flag</span>
+            </div>
+            <div class="program-info">
+                <h2>Tertiary Institutions Preparation</h2>
+                <p>Navigating the institutions application process can be overwhelming. Our prep program guides students through every step, from choosing the right schools to crafting compelling applications and securing financial aid.</p>
+                
+                <ul class="program-features">
+                    <li>Tertiary Institutions selection and application strategy guidance</li>
+                    <li>Essay writing workshops and review sessions</li>
+                    <li>WAEC/NECO/UTME Preparation</li>
+                    <li>SAT/ACT preparation courses</li>
+                    <li>Admission screening preparation and Campus visit coordination</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Stats -->
+    <section class="impact-section">
+        <h2>Our Program Impact</h2>
+        <div class="impact-grid">
+            <div class="impact-item">
+                <h3>92%</h3>
+                <p>Student grade improvement rate</p>
+            </div>
+            <div class="impact-item">
+                <h3>90%</h3>
+                <p>Tertiary Institutions acceptance rate</p>
+            </div>
+            <div class="impact-item">
+                <h3>1,500+</h3>
+                <p>Students served annually</p>
+            </div>
+            <div class="impact-item">
+                <h3>₦5.5M+</h3>
+                <p>In scholarships awarded</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Group5C Foundation. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

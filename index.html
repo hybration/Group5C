@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Group5C Foundation - Empowering Students</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Group5C Foundation</div>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="programs.html">Programs</a></li>
+                <li><a href="get-involved.html">Get Involved</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Empowering Students for Tomorrow</h1>
+            <p>We believe every student deserves access to quality education and opportunities to reach their full potential.</p>
+            <a href="get-involved.html" class="cta-button">Get Involved</a>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="mission">
+        <div class="mission-content">
+            <h2>Our Mission</h2>
+            <p>Group5C Foundation is dedicated to breaking down barriers to education and creating pathways for student success. Through innovative programs and community partnerships, we provide the resources, mentorship, and support students need to thrive academically and personally.</p>
+        </div>
+    </section>
+
+    <!-- Impact Stats -->
+    <section class="stats">
+        <div class="stats-container">
+            <div class="stat-item">
+                <h3>1,500+</h3>
+                <p>Students Supported</p>
+            </div>
+            <div class="stat-item">
+                <h3>250+</h3>
+                <p>Volunteers</p>
+            </div>
+            <div class="stat-item">
+                <h3>15</h3>
+                <p>Partner Schools</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Preview -->
+    <section class="programs">
+        <div class="programs-container">
+            <h2>Our Programs</h2>
+            <div class="programs-grid">
+                <div class="program-card">
+                    <h3>Academic Tutoring</h3>
+                    <p>One-on-one and group tutoring sessions to help students excel in their studies and build confidence.</p>
+                </div>
+                <div class="program-card">
+                    <h3>Mentorship Program</h3>
+                    <p>Connecting students with experienced mentors who guide them through academic and career challenges.</p>
+                </div>
+                <div class="program-card">
+                    <h3>Scholarship Fund</h3>
+                    <p>Financial support to help deserving students access educational opportunities and achieve their dreams.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <h2>Make a Difference Today</h2>
+        <p>Join us in our mission to empower the next generation of leaders</p>
+        <div>
+            <a href="get-involved.html" class="cta-button">Volunteer</a>
+            <a href="get-involved.html" class="cta-button">Donate</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Group5C Foundation. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
